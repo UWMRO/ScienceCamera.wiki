@@ -3,8 +3,8 @@ A no nonsense quick reference for operating the Evora camera through the Evora g
 
 Here is a list of steps to get started with links to their respective steps.
 
-* Verify the default [binning](###SetBinning) and readout.
-  * Connect to camera via the *Camera* menu.
+* Verify the default [binning](#set-binning) and [readout](#set-readout).
+  * Connect to camera via the [*Camera*](#camera-menu) menu.
     * Cool the camera to -82 see using the *Temperature Controls*.
       * Connect to the filter wheel via *Filter* menu.
         * *Home* the filter wheel, and then rotate to the desired filter.

@@ -10,10 +10,38 @@ Here is a list of steps to get started with links to their respective steps.
         * [*Home*](#homing) the filter wheel, and then [*Rotate*](#set-filter) to the desired filter.
           * Setup the night's [data directory](#set-save-directory).
             * Start [taking images](#taking-exposures) (bias -> flats -> objects -> maybe darks)
-              * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
+               * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
 
 # Contents
+1. [Menu Bar](#menu-bar)
+    * [File Menu](#file-menu)
+       * [Set Binning](#set-binning)
+       * [Set Readout Speed](#set-readout-speed)
+       * [Exit](#exit)
+    * [Camera Menu](#camera-menu)
+    * [Filter Menu](#filter-menu)
+    * [View Menu](#view-menu)
+    * [Help Menu](#help-menu)
+2. [Imaging Tab](#imaging-tab)
+    * [Temperature Controls](#temperature-controls)
+       * [Set Temperature](#set-temperature)
+       * [Warm Camera](#warm-camera)
+       * [The Cooler Status Colors](#the-cooler-status-colors)
+    * [Filter Controls](#filter-controls)
+       * [Homing](#homing)
+       * [Set Filter](#set-filter)
+    * [Image/Exposure Type and Exposure Controls](#image/exposure-type-and-exposure-controls)
+       * [Image Type](#image-type)
+       * [Exposure Type](#exposure-type)
+       * [Exposure Controls](#exposure-controls)
+          * [Set Save Directory](#set-save-directory)
+          * [Taking Exposures](#taking-exposures)
+3. [Viewing Window](#viewing-window)
+    * [What's here?](#what's-here?)
+       * [Open an image manually](#open-an-image-manually)
+4. [Log Tab](#log-tab)      
 
+# Menu Bar
 ## File Menu
 A simple drop down menu to click through.
 ### Set Binning
@@ -72,7 +100,7 @@ When the temperature has been set it is safe to disconnect from it but **not to 
 ### Warm Camera
 * **Stop** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
 
-### The Many Few Temperature Status Colors
+### The Cooler Status Colors
 * **Green** - The camera is above 0 C and can be disconnected.
 * **Red** - The camera cooler is in transition to the desired temperature.
 * **Yellow** - The camera is honing in on the desired temperature.  This is less intense than red, but still represents a transition.

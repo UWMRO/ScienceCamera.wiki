@@ -56,7 +56,7 @@ When the temperature has been set it is safe to disconnect from it but **not to 
 ### Warm Camera
 * **Warm** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
 
-### Filter Controls
+## Filter Controls
 
 # Scripting Tab
 This is still under work.

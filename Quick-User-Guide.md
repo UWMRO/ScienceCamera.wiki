@@ -36,3 +36,29 @@ position,filter
 4,r
 5,i
 ```
+
+## View Menu
+A simple drop down menu to click through.
+* **View** - Opens up the image viewing window.  This will be automatically opened as images come in.  See ??? for more about the image viewing window.
+
+## Help Menu
+A simple drop down menu to click through.
+* **Help** - Opens a web browser to the MRO Google Site to the Evora page.
+
+# Imaging Tab
+## Temperature Controls
+This handles cooling and warming of the camera's sensor.  Should be connected to the camera before you can use these.
+### Set Temperature
+When the temperature has been set it is safe to disconnect from it but **not to shutdown**.  Make sure you understand the difference.
+* **Type in temperature** - Use the text box to specify a temperature between -10 and -100; for normal camera usage set this to *-82*.  Note: -82 is the minimum to reduce the dark current, **and** you won't get to -100 without LN2.
+* **Cool** - With the desired temperature entered, use this to "finalize" set the camera temperature.
+
+### Warm Camera
+* **Warm** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
+
+### Filter Controls
+
+# Scripting Tab
+This is still under work.
+
+# Log Tab

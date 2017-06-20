@@ -3,13 +3,14 @@ A no nonsense quick reference for operating the Evora camera through the Evora g
 
 Here is a list of steps to get started with links to their respective steps.
 
-* Verify the default [binning](#set-binning) and [readout](#set-readout).
+* Verify the default [binning](#set-binning) and [readout](#set-readout-speed).
   * Connect to camera via the [*Camera*](#camera-menu) menu.
-    * Cool the camera to -82 see using the *Temperature Controls*.
-      * Connect to the filter wheel via *Filter* menu.
-        * *Home* the filter wheel, and then rotate to the desired filter.
-          * Setup the night's data directory.
-            * Start taking images (bias -> flats -> objects -> maybe darks)
+    * [Cool](#set-temperature) the camera to -82 see using the *Temperature Controls*.
+      * [Connect](#filter-menu) to the filter wheel via *Filter* menu.
+        * [*Home*](#homing) the filter wheel, and then [*Rotate*](#set-filter) to the desired filter.
+          * Setup the night's [data directory](#set-save-directory).
+            * Start [taking images](#taking-exposures) (bias -> flats -> objects -> maybe darks)
+              * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
 
 # Contents
 
@@ -26,7 +27,7 @@ The larger the frequency the smaller the readout time.  Also, the time it takes 
 * **3.0 MHz** - Even faster read time; will lose the most SNR (2x2: ~0.2 s, 1x1: ~0.6 s)
 * **5.0 MHz** - Super fast read out; **don't even use for science**.  As in the camera's user specification this readout time is not for science. (2x2: ~0.1 s, 1x1: ~0.3 s)
 ### Exit
-You can use the *Exit* in the *File* menu to close the software; the "x" at the top of the window has the same effect.
+You can use the *Exit* in the *File* menu to close the software, or the "x" at the top of the window will have same effect.
 
 ## Camera Menu
 A simple drop down menu to click through.  Controls the connections to the camera.
@@ -36,7 +37,7 @@ A simple drop down menu to click through.  Controls the connections to the camer
 
 ## Filter Menu
 A simple drop down menu to click through. Controls the connection to the filter wheel.
-* **Connect** - Connects to the filter wheel and opens up the *Filter Controls*.  **Always *Home* after connecting unless you are sure it is in the filter you want.**
+* **Connect** - Connects to the filter wheel and opens up the *Filter Controls*.  **Always *Home* after connecting.**
 * **Disconnect** - When done with the filter wheel disconnect using this.
 * **Browse** - **Only use on permission from Chris Laws!!**.  This is used to search for a list when switching filter wheel, and subsequently a different filter set.  The list should include wheel position and the filter name formatted as a *.csv* file.  An example follows:
 ```
@@ -69,7 +70,7 @@ When the temperature has been set it is safe to disconnect from it but **not to 
 * **Cool** - With the desired temperature entered, use this to "finalize" set the camera temperature.
 
 ### Warm Camera
-* **Warm** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
+* **Stop** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
 
 ### The Many Few Temperature Status Colors
 * **Green** - The camera is above 0 C and can be disconnected.

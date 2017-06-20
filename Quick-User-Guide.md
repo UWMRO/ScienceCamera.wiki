@@ -6,7 +6,7 @@ A no nonsense quick reference for operating the Evora camera through the Evora g
 ## File Menu
 A simple drop down menu to click through.
 ### Set Binning
-There are two option to choose from.
+There are two option to choose from.  The current binning type is displayed in the bottom-middle left corner of the GUI at ALL times.
 * **1x1** - Readout a full image.
 * **2x2 (Default)** - Readout an image combining 4 pixels to one; effectively 4 times smaller.
 ### Set Readout Speed
@@ -48,6 +48,9 @@ A simple drop down menu to click through.
 # Imaging Tab
 ## Temperature Controls
 This handles cooling and warming of the camera's sensor.  Should be connected to the camera before you can use these.
+
+**Important:** When connected to the camera, the temperature is displayed at the bottom left corner of the GUI at ALL times.
+
 ### Set Temperature
 When the temperature has been set it is safe to disconnect from it but **not to shutdown**.  Make sure you understand the difference.
 * **Type in temperature** - Use the text box to specify a temperature between -10 and -100; for normal camera usage set this to *-82*.  Note: -82 is the minimum to reduce the dark current, **and** you won't get to -100 without LN2.
@@ -56,7 +59,49 @@ When the temperature has been set it is safe to disconnect from it but **not to 
 ### Warm Camera
 * **Warm** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
 
+### The Many Few Temperature Status Colors
+* **Green** - The camera is above 0 C and can be disconnected.
+* **Red** - The camera cooler is in transition to the desired temperature.
+* **Yellow** - The camera is honing in on the desired temperature.  This is less intense than red, but still represents a transition.
+* **Blue** - The camera has reached the cooling target and is ready for exposures.
+
 ## Filter Controls
+The filter wheel does not depend on you being connected to the camera, but of course make sure you are connected to the filter wheel.  See ??? if you missed this.
+
+**Important**: The filter wheel status/position is displayed at the bottom right corner of the GUI at ALL times.
+### Homing
+* **Home** - The *Home* button tells the wheel to find it reference point. **Always home after connecting**.
+    * **FAILED** home - The homing operation can sometimes fail, which is indicated in the status as *FAILED*.  Instead of panicking, run the process over again. In fact, at any point the status turns to *FAILED* just home to resolve the issue.
+### Set Filter
+* **Filter Drop Down Menu** - Provided is a drop down menu of the filter wheel. Selecting the filter you desire to rotate to.
+* **Rotate** - With a filter selected, press this button to tell the filter wheel to rotate.
+
+## Image/Exposure Type and Exposure Controls
+In tandem, the above comprises all the functionality to operate the camera's sensor.
+
+Exposure progress will be displayed in the progress bar located at the bottom of the GUI.  You may find the progress bar goes into an idle mode, this is to just show you the GUI hasn't frozen up and the image is incoming.
+
+### Image Type
+* **Bias** - For taking a 0 second exposure. This means the camera will only readout and not open the shutter.
+* **Flat** - Use this mode for taking sky/dome flats.
+* **Dark** - Using this mode for taking dark images to characterize the nightly dark current.  In this mode the camera's shutters will not open.
+* **Object** - Use this mode for science targets.
+
+### Exposure Type
+* **Single** - Puts the camera into single exposure mode (ie take only one picture).  Used typically for focusing.
+* **Real Time** - Puts the camera into real time exposure mode.  Used, typically, for pointing to give you fast feed back when set to a low exposure time.  **Note:** This mode is not for taking science images; images are not saved and are disposed of.
+* **Series** - Puts the camera into series exposure mode.  Used, typically, for taking hundreds of science images.
+
+### Exposure Controls
+The functionality here can change depending on the *Image Type* and *Exposure Type* set.  I will specify those changes as I introduce the different boxes/buttons.
+#### Set Save Directory
+* **Set Dir.** - This is used to set the save directory, which is displayed at the top of the *Imaging* tab.  Click the button and select the directory to save in (eg *20160718* for July 17th-18th).
+#### Taking Exposures
+* **Save Name** - This is a text box to specify the name give to your image when saved.
+  * *Single Mode* - The name entered will save as is.
+  * *Real Time Mode* - There is no naming images in real time mode, which is reflected by not being able to enter a name in the first place.
+  * *Series Mode* - The name entered will be appended by a counter starting at "_001".
+     * **Continuing the count** - Enter the name of the image where you left off.  This might look like a series that when to "_005" and you want to pick up at "_006".  Enter the name with the "_006" and it will continue the counter **automatically**.
 
 # Scripting Tab
 This is still under work.

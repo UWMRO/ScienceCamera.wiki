@@ -1,13 +1,15 @@
 # What is here?
-A no nonsense quick reference for operating the Evora camera through the Evora graphical user interface (GUI).  The contents of this guide are presented in order for first timers getting started or a more experienced user needing help can quickly skip to their instructions of interest. **I assume you have at least opened the GUI.**
+A no nonsense quick reference for operating the Evora camera through the Evora graphical user interface (GUI).  The contents of this guide are presented in order for first timers getting started or a more experienced user needing help can quickly skip to their instructions of interest.
 
---> Verify the default binning and readout.
- --> Connect to camera via the *Camera* menu.
-  --> Cool the camera to -82 see using the *Temperature Controls*.
-   --> Connect to the filter wheel via *Filter* menu.
-    --> *Home* the filter wheel, and then rotate to the desired filter.
-     --> Setup the night's data directory.
-      --> Start taking images (bias -> flats -> objects -> maybe darks)
+Here is a list of steps to get started with links to their respective steps.
+
+* Verify the default [binning](###SetBinning) and readout.
+  * Connect to camera via the *Camera* menu.
+    * Cool the camera to -82 see using the *Temperature Controls*.
+      * Connect to the filter wheel via *Filter* menu.
+        * *Home* the filter wheel, and then rotate to the desired filter.
+          * Setup the night's data directory.
+            * Start taking images (bias -> flats -> objects -> maybe darks)
 
 # Contents
 

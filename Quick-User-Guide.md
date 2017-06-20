@@ -15,6 +15,8 @@ The larger the frequency the smaller the readout time.  Also, the time it takes 
 * **1.0 MHz** - Faster read time; will lose SNR (2x2: ~0.4 s, 1x1: ~1.5 s)
 * **3.0 MHz** - Even faster read time; will lose the most SNR (2x2: ~0.2 s, 1x1: ~0.6 s)
 * **5.0 MHz** - Super fast read out; **don't even use for science**.  As in the camera's user specification this readout time is not for science. (2x2: ~0.1 s, 1x1: ~0.3 s)
+### Exit
+You can use the *Exit* in the *File* menu to close the software; the "x" at the top of the window has the same effect.
 
 ## Camera Menu
 A simple drop down menu to click through.  Controls the connections to the camera.
@@ -103,7 +105,31 @@ The functionality here can change depending on the *Image Type* and *Exposure Ty
   * *Series Mode* - The name entered will be appended by a counter starting at "_001".
      * **Continuing the count** - Enter the name of the image where you left off.  This might look like a series that when to "_005" and you want to pick up at "_006".  Enter the name with the "_006" and it will continue the counter **automatically**.
 
+* **Exposure Time** - A text box to specify the time of your exposure in seconds.
+  * *Bias Mode* - The time is already filled as 0 and cannot be changed; it wouldn't be a bias otherwise.
+  * *Flat/Dark/Object Modes* - Your free to put any time you want in as long as it is reasonable.
+
+* **Expose** - Button to click when you are ready to take your exposure.  When depressed the button when lock out either until the exposure is done or you abort the imaging.
+  * *Series Mode* - You will be asked how many images to take when using the *Expose* button in conjunction with *Series* mode.
+
+* **Abort** - Only available when there is on going exposure, this will abort any exposures.
+  * *Real Time Mode* - Real time is an indefinite operation that is only stopped using the abort button.
+
+# Viewing Window
+You can open the view window manually following these instructions, but otherwise when an exposure is complete it will open and display your image automatically.
+## What's here?
+There isn't much to this window besides a few things to help check the quality of your image.
+
+* **Image Name** - Presented at the top of the window will be the image name if there is one currently displayed. Note that real time images will not display a name because they are thrown out later.
+* **Display Frame** - Pretty obvious, but this is where you image is displayed
+* **Contrast Slider** - Not "contrast" in the strictest sense, but you can use this to change the overall pixel scaling, like min/max or zscale.
+* **Invert** - If you want to invert the color scale to see stars easier go ahead and check this box.
+* **Status Bar** - At the bottom of the window you have min, max, mean, and the median pixel values of the image.
+### Open an image manually.
+If you want to open a fits/fit image manually click on *Open* in the *File* menu at the top of the window and search for the desired image.
+
+# Log Tab
+
 # Scripting Tab
 This is still under work.
 
-# Log Tab

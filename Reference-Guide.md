@@ -48,20 +48,35 @@ A simple drop down menu to click through.
 There are two option to choose from.  The current binning type is displayed in the bottom-middle left corner of the GUI at ALL times.
 * **1x1** - Readout a full image.
 * **2x2 (Default)** - Readout an image combining 4 pixels to one; effectively 4 times smaller.
+
+<p align="center">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_binning_%20menu.png">
+</p>
+
 ### Set Readout Speed
 The larger the frequency the smaller the readout time.  Also, the time it takes for a readout depends on the binning type.
 * **0.05 MHz (Default)** - This is the ideal read time that will maximize SNR (2x2: ~6 s, 1x1: ~23 s)
 * **1.0 MHz** - Faster read time; will lose SNR (2x2: ~0.4 s, 1x1: ~1.5 s)
 * **3.0 MHz** - Even faster read time; will lose the most SNR (2x2: ~0.2 s, 1x1: ~0.6 s)
 * **5.0 MHz** - Super fast read out; **don't even use for science**.  As in the camera's user specification this readout time is not for science. (2x2: ~0.1 s, 1x1: ~0.3 s)
+
+<p align="center">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_readout_menu.png">
+</p>
+
 ### Exit
 You can use the *Exit* in the *File* menu to close the software, or the "x" at the top of the window will have same effect.
+
 
 ## Camera Menu
 A simple drop down menu to click through.  Controls the connections to the camera.
 * **Connect** - Connects and initializes the camera if need be (initialization take a moment).  Once connected to the camera the GUI will open up the *Exposure Controls* and *Temperature Controls*.
 * **Disconnect** - Disconnects from the camera, and can be easily reconnected using the *Connect* feature.  **This does not shutdown the server** (ie the camera will continue to be on and ready). Use this if you don't want to completely shutdown the camera but comeback at a later time (e.g. warm the camera and come back the next day).
 * **Shutdown** - This runs the full shutdown of the camera.  **Be sure to have warmed to above 0 C before shutdown**.  Any reconnects will need to initialize the camera again.
+
+<p align="center">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_camera_menu.png">
+</p>
 
 ## Filter Menu
 A simple drop down menu to click through. Controls the connection to the filter wheel.
@@ -77,6 +92,9 @@ position,filter
 4,r
 5,i
 ```
+<p align="center">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_filter_menu.png">
+</p>
 
 ## View Menu
 A simple drop down menu to click through.

@@ -5,12 +5,12 @@ Here is a list of steps to get started with links to their respective steps.
 
 * Verify the default [binning](#set-binning) and [readout](#set-readout-speed).
   * Connect to camera via the [*Camera*](#camera-menu) menu.
-    * [Cool](#set-temperature) the camera to -82 see using the *Temperature Controls*.
+    * [Cool](#set-temperature) the camera to -82 C using the *Temperature Controls*.
       * [Connect](#filter-menu) to the filter wheel via *Filter* menu.
         * [*Home*](#homing) the filter wheel, and then [*Rotate*](#set-filter) to the desired filter.
           * Setup the night's [data directory](#set-save-directory).
             * Start [taking images](#taking-exposures) (bias -> flats -> objects -> maybe darks)
-               * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
+                * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
 
 # Contents
 1. [Menu Bar](#menu-bar)

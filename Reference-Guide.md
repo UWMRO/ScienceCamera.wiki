@@ -10,7 +10,7 @@ Here is a list of steps to get started with links to their respective steps.
         * [*Home*](#homing) the filter wheel, and then [*Rotate*](#set-filter) to the desired filter.
           * Setup the night's [data directory](#set-save-directory).
             * Start [taking images](#taking-exposures) (bias -> flats -> objects -> maybe darks)
-                * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
+               * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
 
 # Contents
 1. [Menu Bar](#menu-bar)

@@ -1,5 +1,5 @@
 Welcome to the Evora science camera wiki!
 
-[[Reference Manual|Reference Manual]]
+[[Reference Guide|Reference Guide]]
 
 Developer Guide

@@ -1,7 +1,7 @@
 # What is here?
-A no nonsense quick reference for operating the Evora camera through the Evora graphical user interface (GUI).  The contents of this guide are presented in order for first timers getting started or a more experienced user needing help can quickly skip to their instructions of interest.
+A no nonsense quick reference for operating the Evora camera with the Evora graphical user interface (GUI).  This acts as a place for users, whether new or seasoned, get a short synopsis on every aspect of the GUI.
 
-Here is a list of steps to get started with links to their respective steps.
+Here is a list of steps that reflect the MRO check list.  Click on the links to be taken to each camera operation for more details.
 
 * Verify the default [binning](#set-binning) and [readout](#set-readout-speed).
   * Connect to camera via the [*Camera*](#camera-menu) menu.
@@ -54,11 +54,11 @@ There are two option to choose from.  The current binning type is displayed in t
 </p>
 
 ### Set Readout Speed
-The larger the frequency the smaller the readout time.  Also, the time it takes for a readout depends on the binning type.
+The larger the frequency, the smaller the readout time.  Also, the time it takes for a readout depends on the binning type.
 * **0.05 MHz (Default)** - This is the ideal read time that will maximize SNR (2x2: ~6 s, 1x1: ~23 s)
 * **1.0 MHz** - Faster read time; will lose SNR (2x2: ~0.4 s, 1x1: ~1.5 s)
 * **3.0 MHz** - Even faster read time; will lose the most SNR (2x2: ~0.2 s, 1x1: ~0.6 s)
-* **5.0 MHz** - Super fast read out; **don't even use for science**.  As in the camera's user specification this readout time is not for science. (2x2: ~0.1 s, 1x1: ~0.3 s)
+* **5.0 MHz** - Super fast read out; **don't even use for science**.  The camera specifications designate for focusing and visualizing only. (2x2: ~0.1 s, 1x1: ~0.3 s)
 
 <p align="center">
   <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_readout_menu.png">
@@ -67,12 +67,13 @@ The larger the frequency the smaller the readout time.  Also, the time it takes 
 ### Exit
 You can use the *Exit* in the *File* menu to close the software, or the "x" at the top of the window will have same effect.
 
+**Put in image**
 
 ## Camera Menu
 A simple drop down menu to click through.  Controls the connections to the camera.
-* **Connect** - Connects and initializes the camera if need be (initialization take a moment).  Once connected to the camera the GUI will open up the *Exposure Controls* and *Temperature Controls*.
-* **Disconnect** - Disconnects from the camera, and can be easily reconnected using the *Connect* feature.  **This does not shutdown the server** (ie the camera will continue to be on and ready). Use this if you don't want to completely shutdown the camera but comeback at a later time (e.g. warm the camera and come back the next day).
-* **Shutdown** - This runs the full shutdown of the camera.  **Be sure to have warmed to above 0 C before shutdown**.  Any reconnects will need to initialize the camera again.
+* **Connect** - Connects and initializes the camera if it isn't already (initialization take a moment).  Once connected to the camera, the GUI buttons in *Exposure Controls* and *Temperature Controls* will become clickable.
+* **Disconnect** - Disconnects from the camera, and can be easily reconnected using the *Connect* feature.  **This does not shutdown the server**, as in the camera will continue to be on and ready. Use this if you don't want to completely shutdown the camera but comeback at a later time (e.g. warm the camera and come back the next day).
+* **Shutdown** - This initiates the full shutdown of the camera.  **Be sure to have warmed to above 0 C before shutting down**.  Future connects will initialize the camera again.
 
 <p align="center">
   <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_camera_menu.png">
@@ -80,9 +81,9 @@ A simple drop down menu to click through.  Controls the connections to the camer
 
 ## Filter Menu
 A simple drop down menu to click through. Controls the connection to the filter wheel.
-* **Connect** - Connects to the filter wheel and opens up the *Filter Controls*.  **Always *Home* after connecting.**
+* **Connect** - Connects to the filter wheel making the buttons in *Filter Controls* clickable.  **Always *Home* after connecting.**
 * **Disconnect** - When done with the filter wheel disconnect using this.
-* **Browse** - **Only use on permission from Chris Laws!!**.  This is used to search for a list when switching filter wheel, and subsequently a different filter set.  The list should include wheel position and the filter name formatted as a *.csv* file.  An example follows:
+* **Browse** - **Only use on permission from Chris Laws!!**.  This is used to search for a list of filters when switching filter wheels.  The list should include wheel position and the filter name formatted as a *.csv* file.  An example follows:
 ```
 position,filter
 0,Ha

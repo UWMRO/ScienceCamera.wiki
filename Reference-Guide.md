@@ -99,31 +99,35 @@ position,filter
 
 ## View Menu
 A simple drop down menu to click through.
-* **View** - Opens up the image viewing window.  This will be automatically opened as images come in.  See ??? for more about the image viewing window.
+* **View** - Opens up the image viewing window.  This will automatically open as images come in.  See ??? for more about the image viewing window.
+
+<p align="center">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_image_window.png">
+</p>
 
 ## Help Menu
 A simple drop down menu to click through.
-* **Help** - Opens a web browser to the MRO Google Site to the Evora page.
+* **Help** - Opens a web browser to the Evora documentation on the MRO Google site.
 
 # Imaging Tab
 ## Temperature Controls
-This handles cooling and warming of the camera's sensor.  Should be connected to the camera before you can use these.
+This handles cooling and warming of the camera's sensor.  Need to be connected to the camera before you can use these.
 
 **Important:** When connected to the camera, the temperature is displayed at the bottom left corner of the GUI at ALL times.
 
 ### Set Temperature
-When the temperature has been set it is safe to disconnect from it but **not to shutdown**.  Make sure you understand the difference.
-* **Type in temperature** - Use the text box to specify a temperature between -10 and -100; for normal camera usage set this to *-82*.  Note: -82 is the minimum to reduce the dark current, **and** you won't get to -100 without LN2.
-* **Cool** - With the desired temperature entered, use this to "finalize" set the camera temperature.
+When the temperature has been set it is safe to *Disconnect* from it but **not to shutdown**.  Make sure you understand the difference.
+* **Type in temperature** - Use the text box to specify a temperature between -10 and -100.  For normal camera usage set this to *-82*.  Note: -82 is the minimum to reduce the dark current, **and** you won't get to -100 without LN2.
+* **Cool** - With the desired temperature entered, use this to actually set the camera temperature.
 
 ### Warm Camera
 * **Stop** - Turn off the camera's cooler thus warming the camera. Wait until above 0 C before using the *Shutdown* option in the *Camera* menu.
 
 ### The Cooler Status Colors
-* **Green** - The camera is above 0 C and can be disconnected.
+* **Green** - The camera is above 0 C and can be shutdown.
 * **Red** - The camera cooler is in transition to the desired temperature.
-* **Yellow** - The camera is honing in on the desired temperature.  This is less intense than red, but still represents a transition.
-* **Blue** - The camera has reached the cooling target and is ready for exposures.
+* **Yellow** - The camera is honing in on the desired temperature.
+* **Blue** - The camera has reached the cooling target, is stable, and ready for exposures.
 
 ## Filter Controls
 The filter wheel does not depend on you being connected to the camera, but of course make sure you are connected to the filter wheel.  See ??? if you missed this.

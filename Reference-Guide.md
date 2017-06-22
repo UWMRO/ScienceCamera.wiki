@@ -30,14 +30,14 @@ Here is a list of steps that reflect the MRO check list.  Click on the links to 
     * [Filter Controls](#filter-controls)
        * [Homing](#homing)
        * [Set Filter](#set-filter)
-    * [Image/Exposure Type and Exposure Controls](#image/exposure-type-and-exposure-controls)
+    * [Image And Exposure Types and Exposure Controls](#image-and-exposure-types-and-exposure-controls)
        * [Image Type](#image-type)
        * [Exposure Type](#exposure-type)
        * [Exposure Controls](#exposure-controls)
           * [Set Save Directory](#set-save-directory)
           * [Taking Exposures](#taking-exposures)
 3. [Viewing Window](#viewing-window)
-    * [What's here?](#what's-here?)
+    * [Window Features](#window-features)
        * [Open an image manually](#open-an-image-manually)
 4. [Log Tab](#log-tab)      
 
@@ -157,7 +157,7 @@ The filter wheel does not depend on you being connected to the camera, but of co
   <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_filter_wheel_rotate.png">
 </p>
 
-## Image/Exposure Type and Exposure Controls
+## Image And Exposure Types and Exposure Controls
 In tandem, the above comprises all the functionality to operate the camera's sensor.
 
 Exposure progress will be displayed in the progress bar located at the bottom of the GUI.  You may find the progress bar goes into an idle mode, this is to just show you the GUI hasn't frozen up and the image is incoming.
@@ -210,7 +210,7 @@ The functionality here can change depending on the *Image Type* and *Exposure Ty
 
 # Viewing Window
 You can open the view window manually following these instructions, but otherwise when an exposure is complete it will open and display your image automatically.
-## What's here?
+## Window Features
 There isn't much to this window besides a few things to help check the quality of your image.
 
 * **Image Name** - Presented at the top of the window will be the image name if there is one currently displayed. Note that real time images will not display a name because they are thrown out later.

@@ -3,14 +3,14 @@ A no nonsense quick reference for operating the Evora camera with the Evora grap
 
 Here is a list of steps that reflect the MRO check list.  Click on the links to be taken to each camera operation for more details.
 
-* Verify the default [binning](#set-binning) and [readout](#set-readout-speed).
-  * Connect to camera via the [*Camera*](#camera-menu) menu.
-    * [Cool](#set-temperature) the camera to -82 C using the *Temperature Controls*.
-      * [Connect](#filter-menu) to the filter wheel via *Filter* menu.
-        * [*Home*](#homing) the filter wheel, and then [*Rotate*](#set-filter) to the desired filter.
-          * Setup the night's [data directory](#set-save-directory).
-            * Start [taking images](#taking-exposures) (bias -> flats -> objects -> maybe darks)
-               * [Warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
+1. Verify the default [binning](#set-binning) and [readout](#set-readout-speed).
+2. Connect to camera via the [*Camera*](#camera-menu) menu.
+3. [Cool](#set-temperature) the camera to -82 C using the *Temperature Controls*.
+4. [Connect](#filter-menu) to the filter wheel via *Filter* menu.
+5. [*Home*](#homing) the filter wheel, and then [*Rotate*](#set-filter) to the desired filter.
+6. Setup the night's [data directory](#set-save-directory).
+7. Start [taking images](#taking-exposures) (bias -> flats -> objects -> maybe darks)
+8. At the end of the night [warm](#warm-camera) camera to above 0 C, [*Shutdown*](#camera-menu) the camera, [*Disconnect*](#filter-menu) the filter, and [close](#exit) the software.
 
 # Contents
 1. [Menu Bar](#menu-bar)

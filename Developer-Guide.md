@@ -5,10 +5,11 @@ Note that doc/ contains Tristan's guide for Developer guide, along with manufact
 ### Software Notes
 
 Important files in gui/ are,
-- photoAquasitionGUI.py: starts the gui
+- photoAcquisitionGUI.py: starts the gui
 - AddLinearSpacer.py: many important things ended up in here, including IP addresses for the TCS systems, possibly parsing commands for the filter wheel.
-andor.py: swig file, but not sure if it's in use
-evora_server.py: seems to have methods for taking exposures, etc. 
+- AcquisitionClasses.py: handles everything in the imaging tab
+- andor.py: swig file, but not sure if it's in use
+- evora_server.py: seems to have methods for taking exposures, etc. 
 
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 

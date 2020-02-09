@@ -1,6 +1,9 @@
 Welcome to the Evora science camera wiki!
 
 ### [[Reference Guide | Reference Guide]]
-A guide to the Evora software that acts as a reference on the functionality.
+A "no nonsense quick reference for operating the Evora camera".
+
+### [[EvoraDocumentation.pdf|doc/EvoraDocumentation.pdf]]
+A description of the Evora software.
 
 ### Developer Guide

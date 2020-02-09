@@ -1,4 +1,4 @@
-The primary science camera at Manastash Ridge Observatory is an Andor CCD camera called Evora. The software that runs the camera is also called Evora, and is gui/photoAquasitionGUI.py.
+The primary science camera at Manastash Ridge Observatory is an Andor CCD camera called Evora. The user interface for the camera is also called Evora, and is started by running gui/photoAquasitionGUI.py.
 
 Other Directories
 - doc: Developer guide and manufacturer SDK documentations

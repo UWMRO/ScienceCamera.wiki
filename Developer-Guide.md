@@ -18,7 +18,7 @@ Dependancies are similar to the TCS, with the addition of Pandas. For a virtual 
 ```
 sudo git clone https://github.com/UWMRO/TCS.git
 sudo apt-get install python-wxgtk3.0
-virtualenv venv
+python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 mkdir logs

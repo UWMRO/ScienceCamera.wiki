@@ -1,4 +1,4 @@
-The primary science camera at Manastash Ridge Observatory is an Andor CCD camera called Evora. The user interface for the camera is also called Evora, and is started by running gui/photoAquasitionGUI.py.
+The primary science camera at Manastash Ridge Observatory is an Andor CCD camera called Evora. The user interface for the camera is also called Evora, and is started by running gui/photoAquisitionGUI.py.
 
 ### Software Notes
 
@@ -11,6 +11,18 @@ Important files are,
 - gui/evora_server.py: runs on machine physically connected to camera. 
 - include/: andor.py is built here, and then copied to gui "upon" install of the drivers
 
+### Installation
+
+Dependancies are similar to the TCS, with the addition of Pandas. For a virtual environment:
+
+```
+sudo git clone https://github.com/UWMRO/TCS.git
+sudo apt-get install python-wxgtk3.0
+virtualenv venv
+source venv/bin/activate
+pip install -r requirements.txt
+mkdir logs
+```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 
 ### Unused Software

@@ -7,9 +7,9 @@ Important files are,
 - gui/photoAcquisitionGUI.py: starts the client interface
 - gui/AddLinearSpacer.py: many important things ended up in here, including IP addresses for the TCS systems, possibly parsing commands for the filter wheel.
 - gui/AcquisitionClasses.py: handles everything in the imaging tab
-- gui/andor.py: How evora_server.py calls the camera functions (like expose)
+- gui/andor.py: How evora_server.py calls the camera functions (like expose). "The functions in there are not to be trusted except for those "swigged". You can find the functions that are being swigged in atmcdLxd.i of the include folder."
 - gui/evora_server.py: runs on machine physically connected to camera. 
-- include/: andor.py is built here, and then copied to gui "upon" install of the drivers
+- include/: andor.py is built here, and then copied to gui "upon" install of the drivers.
 
 ### Installation
 

@@ -16,22 +16,12 @@ Important files are,
 Dependancies are similar to the TCS, with the addition of Pandas. For a virtual environment:
 
 ```
-sudo git clone https://github.com/UWMRO/TCS.git
+sudo git clone https://github.com/UWMRO/ScienceCamera.git
 sudo apt-get install python-wxgtk3.0
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 mkdir logs
 ```
-Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
+Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython--Phoenix--which represents a major overhaul of the package.
 
-### Unused Software
-
-- etc: Example(?) files. Part of an initial upload of many files from Andor, denoted by "uplaod" from here on out.
-- examples/console: Andor example programs demonstrating use of the SDK ("uplaod")
-- filter: Release version of the TelescopeServer, then called fw_server.py (fw=filter wheel)
-- lib: Andor libraries ("uplaod")
-- reductions: only contains logfile and header script from previous TCS and Camera (GTCC and Spyder)
-- script: Andor scripts ("uplaod")
-- src/driver: Andor Linux PCI driver and associated files ("uplaod")
-- various files associated with the initial "uplaod" of Andor software  

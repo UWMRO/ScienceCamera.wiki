@@ -14,14 +14,22 @@ Important files are,
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (wxPython v4.x, or Phoenix--a major overhaul of the package).
 
 ```
-wxgtk3.0
-astropy (implies numpy)
-matplotlib
-twisted
-pandas
+pip install numpy
+pip install astropy
+pip install matplotlib
+pip install twisted
+pip install pandas
+apt install wxgtk3.0
+pip install -e ../. 
 ```
+The last statement in the code block is the installation of Evora itself. Once Evora is installed, run it from the evora directory, like this:
+
+```
+ScienceCamera/evora $ python client/gui/gui.py
+```
+
 Pip works for most libraries except: 
-- I used apt to install wxpython, haven't tested the pip install
+- I used apt to install wxpython, have tested the pip install
 - matplotlib with python2.7 may fail with the error that it can't find 'py27-backports-functools_lru_cache'. Solution is to:
 ```
 sudo pip2 uninstall backports.functools-lru-cache

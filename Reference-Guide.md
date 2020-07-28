@@ -50,7 +50,7 @@ There are two option to choose from.  The current binning type is displayed in t
 * **2x2 (Default)** - Readout an image combining 4 pixels to one; effectively 4 times smaller.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_binning_%20menu.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_binning_menu.png">
 </p>
 
 ### Set Readout Speed
@@ -61,7 +61,7 @@ The larger the frequency, the smaller the readout time.  Also, the time it takes
 * **5.0 MHz** - Super fast read out; **don't even use for science**.  The camera specifications designate for focusing and visualizing only. (2x2: ~0.1 s, 1x1: ~0.3 s)
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_readout_menu.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_readout_menu.png">
 </p>
 
 ### Exit
@@ -76,7 +76,7 @@ A simple drop down menu to click through.  Controls the connections to the camer
 * **Shutdown** - This initiates the full shutdown of the camera.  **Be sure to have warmed to above 0 C before shutting down**.  Future connects will initialize the camera again.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_camera_menu.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_camera_menu.png">
 </p>
 
 ## Filter Menu
@@ -94,7 +94,7 @@ position,filter
 5,i
 ```
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_filter_menu.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_filter_menu.png">
 </p>
 
 ## View Menu
@@ -117,7 +117,7 @@ When the temperature has been set it is safe to *Disconnect* from it but **not t
 * **Cool** - With the desired temperature entered, use this to actually set the camera temperature.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_set_temperature.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_set_temperature.png">
 </p>
 
 ### Warm Camera
@@ -130,10 +130,10 @@ When the temperature has been set it is safe to *Disconnect* from it but **not t
 * **Blue** - The camera has reached the cooling target, is stable, and ready for exposures.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/green_square.png">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/red_square.png">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/yellow_square.png">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/blue_square.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/green_square.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/red_square.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/yellow_square.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/blue_square.png">
 </p>
 
 ## Filter Controls
@@ -145,7 +145,7 @@ The filter wheel does not depend on you being connected to the camera, but, of c
     * **FAILED** home - The homing operation can sometimes fail, which is indicated in the status as *FAILED*.  Instead of panicking, run the homing process again. In fact, at any point the status turns to *FAILED* just home to resolve the issue.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_filter_wheel_homing.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_filter_wheel_homing.png">
 </p>
 
 ### Set Filter
@@ -153,8 +153,8 @@ The filter wheel does not depend on you being connected to the camera, but, of c
 * **Rotate** - With a filter selected, press this button to tell the filter wheel to rotate.  The *Rotate* button will turn green to grab your attention.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_filter_wheel_type_menu.png">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_filter_wheel_rotate.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_filter_wheel_type_menu.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_filter_wheel_rotate.png">
 </p>
 
 ## Image And Exposure Types and Exposure Controls
@@ -179,7 +179,7 @@ The functionality here can change depending on the *Image Type* and *Exposure Ty
 * **Set Dir.** - This is used to set the save directory, which is displayed at the top of the *Imaging* tab.  Click the button and select the directory to save in (eg *20160718* for July 17th-18th).
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_setting_directory.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_setting_directory.png">
 </p>
 
 #### Taking Exposures
@@ -188,14 +188,14 @@ The functionality here can change depending on the *Image Type* and *Exposure Ty
   * *Real Time Mode* - There is no naming images in real time mode.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_taking_exposure.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_taking_exposure.png">
 </p>
 
   * *Series Mode* - The name entered will be appended by a counter starting at "_001".
      * **Continuing the count** - Enter the name of the image where you left off.  For example, if you had a series that ended at "_005" and you want to pick up at "_006".  Enter the name base name with "_006" appended and it will continue the counter.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_series_exposure.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_series_exposure.png">
 </p>
 
 * **Exposure Time** - A text field to specify the time of your exposure in seconds.
@@ -220,7 +220,7 @@ There isn't much to this window besides a few things to help check the quality o
 * **Status Bar** - At the bottom of the window you have min, max, mean, and the median pixel values of the image.
 
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_image_window.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_image_window.png">
 </p>
 
 ### Open a past image.
@@ -229,7 +229,7 @@ If you want to open a fits/fit image manually click on *Open* in the *File* menu
 # Log Tab
 Notable events are logged here.  For example, if you start a series of images you can see when it was started with the time stamp and how many have completed.
 <p align="center">
-  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/doc/userGuidePics/evora_log_tab.png">
+  <img src="https://github.com/UWMRO/ScienceCamera/blob/master/docs/userGuidePics/evora_log_tab.png">
 </p>
 
 # Scripting Tab

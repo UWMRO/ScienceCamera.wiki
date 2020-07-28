@@ -3,11 +3,11 @@ The primary science camera at Manastash Ridge Observatory is an Andor CCD camera
 ### Software Notes
 
 Important files are:
-- gui/photo_acquisition_gui.py: starts the client interface
-- gui/acquisition_classes.py: handles everything in the imaging tab
-- gui/andor.py: How evora_server.py calls the camera functions (like expose). "The functions in there are not to be trusted except for those "swigged". You can find the functions that are being swigged in atmcdLxd.i of the include folder."
-- gui/evora_server.py: runs on machine physically connected to camera. 
-- include/: andor.py is built here, and then copied to gui "upon" install of the drivers.
+- client/gui/gui.py: starts the client interface
+- common/classes/acquisition_classes.py: handles everything in the imaging tab
+- server/andor/andor.py: How evora_server.py calls the camera functions (like expose). "The functions in there are not to be trusted except for those "swigged". You can find the functions that are being swigged in atmcdLxd.i of the include folder."
+- server/server.py: runs on machine physically connected to camera. 
+- server/andor/include/: andor.py is built here, and then copied to gui "upon" install of the drivers.
 
 ### Python Dependencies / Installation
 

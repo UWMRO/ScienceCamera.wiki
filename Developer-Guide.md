@@ -18,12 +18,8 @@ Important files are:
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (wxPython v4.x, or Phoenix--a major overhaul of the package).
 
 ```
-pip2 install numpy
-pip2 install astropy
-pip2 install matplotlib
-pip2 install twisted
-pip2 install pandas
-apt install libwxgtk3.0-gtk3-0v5 libwxgtk3.0-gtk3-dev
+apt install python2 python2-dev libwxgtk3.0-gtk3-0v5 libwxgtk3.0-gtk3-dev
+pip2 install numpy astropy matplotlib twisted pandas
 pip2 install -e ../. 
 ```
 The last statement in the code block is the installation of Evora itself. Once Evora is installed, run it from the evora directory, like this:

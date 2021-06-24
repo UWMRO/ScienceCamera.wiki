@@ -1,4 +1,4 @@
-The primary science camera at Manastash Ridge Observatory is an Andor CCD camera called Evora. The user interface for the camera is also called Evora, and is started by running gui/photoAquisitionGUI.py.
+The primary science camera at Manastash Ridge Observatory is an [Andor CCD camera](https://andor.oxinst.com/products/ikon-xl-and-ikon-large-ccd-series/ikon-m-934) called Evora. The user interface for the camera is also called Evora, and is started from `evora/` with `python2 client/gui/gui.py`.
 
 ### Software Notes
 
@@ -18,13 +18,13 @@ Important files are:
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (wxPython v4.x, or Phoenix--a major overhaul of the package).
 
 ```
-pip install numpy
-pip install astropy
-pip install matplotlib
-pip install twisted
-pip install pandas
-apt install wxgtk3.0
-pip install -e ../. 
+pip2 install numpy
+pip2 install astropy
+pip2 install matplotlib
+pip2 install twisted
+pip2 install pandas
+apt install libwxgtk3.0-gtk3-0v5 libwxgtk3.0-gtk3-dev
+pip2 install -e ../. 
 ```
 The last statement in the code block is the installation of Evora itself. Once Evora is installed, run it from the evora directory, like this:
 

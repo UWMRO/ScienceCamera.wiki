@@ -3,14 +3,14 @@ The primary science camera at Manastash Ridge Observatory is an Andor CCD camera
 ### Software Notes
 
 Important files are:
-- evora/client/gui/gui.py: starts the client interface
-- evora/common/classes/acquisition_classes.py: handles everything in the imaging tab
-- evora/common/netconsts.py: constants relating to networking such as IP addresses and ports
-- evora/server/andor/andor.py: How evora_server.py calls the camera functions (like expose). "The functions in there are not to be trusted except for those "swigged". You can find the functions that are being swigged in atmcdLxd.i of the include folder."
-- evora/server/server.py: runs on machine physically connected to camera. 
-- evora/server/ftp_server.py: how images are transferred from server to client
-- evora/server/andor/include/: andor.py is built here, and then copied to gui "upon" install of the drivers.
-- evora-gui/main.qml: defines the new GUI that is not in use yet
+- `evora/client/gui/gui.py`: starts the client interface
+- `evora/common/classes/acquisition_classes.py`: handles everything in the imaging tab
+- `evora/common/netconsts.py`: constants relating to networking such as IP addresses and ports
+- `evora/server/andor/andor.py`: How evora_server.py calls the camera functions (like expose). "The functions in there are not to be trusted except for those "swigged". You can find the functions that are being swigged in atmcdLxd.i of the include folder."
+- `evora/server/server.py`: runs on machine physically connected to camera. 
+- `evora/server/ftp_server.py`: how images are transferred from server to client
+- `evora/server/andor/include/`: andor.py is built here, and then copied to gui "upon" install of the drivers.
+- `evora-gui/main.qml`: defines the new GUI that is not in use yet
 
 
 ### Python Dependencies / Installation

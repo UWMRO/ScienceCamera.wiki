@@ -18,7 +18,7 @@ Important files are:
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (wxPython v4.x, or Phoenix--a major overhaul of the package).
 
 ```
-apt install python2 python2-dev libwxgtk3.0-gtk3-0v5 libwxgtk3.0-gtk3-dev
+sudo apt install python2 python2-dev libwxgtk3.0-gtk3-0v5 libwxgtk3.0-gtk3-dev
 pip2 install numpy astropy matplotlib twisted pandas mock
 pip2 install -e ../. 
 ```
